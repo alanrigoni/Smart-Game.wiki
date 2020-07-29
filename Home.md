@@ -8,7 +8,7 @@
    1. [Modelagem de Dados](https://github.com/alanrigoni/Smart-Game/wiki/Modelagem-de-Dados)
    1. [Design de Telas](https://github.com/alanrigoni/Smart-Game/wiki/Design-de-Telas)
 1. [Software Desenvolvido](https://github.com/alanrigoni/Smart-Game/wiki/Software-Desenvolvido)
-   1. [Linguagem de Programação](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Linguagem-de-Programa%C3%A7%C3%A3o)
+   1. [Linguagem de Programação](https://github.com/alanrigoni/Smart-Game/wiki/Linguagem-de-Programa%C3%A7%C3%A3o)
    1. [Persistência de Dados](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Persist%C3%AAncia-de-Dados)
    1. [Frameworks/Ferramentas](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Frameworks)
    1. [Recursos Físicos](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Recursos-F%C3%ADsicos)
