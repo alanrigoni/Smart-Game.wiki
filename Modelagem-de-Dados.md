@@ -6,7 +6,7 @@ A modelagem de dados tem como objetivo gerar a estruturação dos dados utilizad
 
 O diagrama de caso de uso descreve todas as funcionalidades propostas para a aplicação e seus respectivos atores (papéis de software ou de usuário).
 
-![Diagrama_de_Caso_de_Uso](https://github.com/alanrigoni/Smart-Game/wiki/Caso-de-Uso)
+[Diagrama_de_Caso_de_Uso](https://github.com/alanrigoni/Smart-Game/wiki/Caso-de-Uso)
 
 Caso de Uso | Descrição
 ---------| -------
@@ -21,7 +21,7 @@ Avançar Para Próxima Fase|Respondendo corretamente, o personagem poderá avan�
 ## Diagrama de Classe
 O diagrama de classe é considerado a parte central UML pois representa todos os elementos de dados que serão utilizados pela aplicação e pelo banco de dados.
 
-![Diagrama de Classe](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Dados)
+[Diagrama de Classe](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Dados)
 
 Classe | Descrição
 ---------| -------
