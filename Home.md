@@ -1,7 +1,7 @@
 # Índice Extensivo
 
 1. [Projeto de Software](https://github.com/alanrigoni/Smart-Game/wiki/Projeto-de-Software)
-   1. [Introdução](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Introdu%C3%A7%C3%A3o)
+   1. [Introdução](https://github.com/alanrigoni/Smart-Game/wiki/Introdu%C3%A7%C3%A3o)
    1. [Objetivos](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Objetivos)
    1. [Justificativa](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Justificativa)
    1. [Requisitos](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Requisitos)
