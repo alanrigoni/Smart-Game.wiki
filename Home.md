@@ -11,7 +11,7 @@
    1. [Linguagem de Programação](https://github.com/alanrigoni/Smart-Game/wiki/Linguagem-de-Programa%C3%A7%C3%A3o)
    1. [Persistência de Dados](https://github.com/alanrigoni/Smart-Game/wiki/Persist%C3%AAncia-de-Dados)
    1. [Frameworks/Ferramentas](https://github.com/alanrigoni/Smart-Game/wiki/Frameworks)
-   1. [Recursos Físicos](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Recursos-F%C3%ADsicos)
+   1. [Recursos Físicos](https://github.com/alanrigoni/Smart-Game/wiki/Recursos-F%C3%ADsicos)
    1. [Estrutura](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Estrutura)
    1. [Instalação/Compilação](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Instala%C3%A7%C3%A3o)
    1. [Execução](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Execu%C3%A7%C3%A3o)
