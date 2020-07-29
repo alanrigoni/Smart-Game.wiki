@@ -16,5 +16,5 @@
    1. [Instalação/Compilação](https://github.com/alanrigoni/Smart-Game/wiki/Instala%C3%A7%C3%A3o-e-Compila%C3%A7%C3%A3o)
    1. [Execução](https://github.com/alanrigoni/Smart-Game/wiki/Execu%C3%A7%C3%A3o)
    1. [Informações Adicionais](https://github.com/alanrigoni/Smart-Game/wiki/Informa%C3%A7%C3%B5es-Adicionais)
-   1. [Sobre os Autores](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Sobre-os-Autores)
+   1. [Sobre os Autores](https://github.com/alanrigoni/Smart-Game/wiki/Sobre-os-Autores)
 1. [Manual do Usuário](uploads/2be02bfe69d39389bab130603ced58e9/Manual_do_usuário.docx)
