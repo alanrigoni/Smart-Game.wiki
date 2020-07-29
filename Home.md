@@ -6,7 +6,7 @@
    1. [Justificativa](https://github.com/alanrigoni/Smart-Game/wiki/Justificativa)
    1. [Requisitos](https://github.com/alanrigoni/Smart-Game/wiki/Requisitos)
    1. [Modelagem de Dados](https://github.com/alanrigoni/Smart-Game/wiki/Modelagem-de-Dados)
-   1. [Design de Telas](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Design-de-Telas)
+   1. [Design de Telas](https://github.com/alanrigoni/Smart-Game/wiki/Design-de-Telas)
 1. [Software Desenvolvido](https://github.com/alanrigoni/Smart-Game/wiki/Software-Desenvolvido)
    1. [Linguagem de Programação](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Linguagem-de-Programa%C3%A7%C3%A3o)
    1. [Persistência de Dados](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Persist%C3%AAncia-de-Dados)
