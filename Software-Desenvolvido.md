@@ -11,6 +11,6 @@ Para troca de dados, foi utilizado arquivos JSON. JSON é em formato texto e com
 1. [Recursos Físicos](https://github.com/alanrigoni/Smart-Game/wiki/Recursos-F%C3%ADsicos)
 1. [Estrutura](https://github.com/alanrigoni/Smart-Game/wiki/Estrutura)
 1. [Instalação/Compilação](https://github.com/alanrigoni/Smart-Game/wiki/Instala%C3%A7%C3%A3o-e-Compila%C3%A7%C3%A3o)
-1. [Execução](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Execu%C3%A7%C3%A3o)
+1. [Execução](https://github.com/alanrigoni/Smart-Game/wiki/Execu%C3%A7%C3%A3o)
 1. [Informações Adicionais](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Informa%C3%A7%C3%B5es-Adicionais)
 1. [Sobre os Autores](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Sobre-os-Autores)
