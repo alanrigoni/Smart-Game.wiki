@@ -6,5 +6,5 @@ Esta seção tem como objetivo descrever todas as etapas do projeto de software,
 1. [Objetivos](https://github.com/alanrigoni/Smart-Game/wiki/Objetivos)
 1. [Justificativa](https://github.com/alanrigoni/Smart-Game/wiki/Justificativa)
 1. [Requisitos](https://github.com/alanrigoni/Smart-Game/wiki/Requisitos)
-1. [Modelagem de Dados](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Modelagem-de-Dados)
+1. [Modelagem de Dados](https://github.com/alanrigoni/Smart-Game/wiki/Modelagem-de-Dados)
 1. [Design de Telas](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Design-de-Telas)
