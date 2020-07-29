@@ -21,7 +21,7 @@ Avançar Para Próxima Fase|Respondendo corretamente, o personagem poderá avan�
 ## Diagrama de Classe
 O diagrama de classe é considerado a parte central UML pois representa todos os elementos de dados que serão utilizados pela aplicação e pelo banco de dados.
 
-[Diagrama de Classe](https://gitlab.com/AlanRigoni2602/smart-game/wikis/home/Dados)
+[Diagrama de Classe](https://github.com/alanrigoni/Smart-Game/wiki/Diagrama-de-Classe)
 
 Classe | Descrição
 ---------| -------
